@@ -5,9 +5,12 @@
     "money": "奨学金",
     "schools": "大学",
     "emails": "メール",
+    "recommend": "推薦",
     "hunt": "ハント",
     "letters": "手紙",
-    "language": "言語"
+    "language": "言語",
+    "menu": "メニュー",
+    "close": "閉じる"
   },
   "hero": {
     "stamp": "給付型の進学",
@@ -46,16 +49,17 @@
   },
   "emails": {
     "title": "公式メール",
-    "intro": "公開されている事務の宛先です。教授の名簿をかき集めたものではありません。下に研究室の公式ページを貼ると、そのページ上のメールだけ読みます。",
+    "intro": "公式ページに載っている窓口です。研究室の多くはフォームだけで、HTMLに教授のメールを出しません。下に公式URLを貼ると、そのページに書いてある宛先だけ読みます。",
     "sourcePage": "出典ページ",
     "pullTitle": "公式ページからメールを取る",
     "readPage": "ページを読む",
     "reading": "読み込み中…",
-    "savedFromPages": "ページから保存"
+    "savedFromPages": "ページから保存",
+    "liveNote": "ライブ検索で公式ページに載っていた宛先です。"
   },
   "hunt": {
     "title": "ハント",
-    "intro": "奨学金と大学の公式ページを確認します。新しいメール、日付、募集はここに残ります。通知を許可すると知らせます。",
+    "intro": "サイトを開いているあいだ、これらの公式ページも裏で確認します。今すぐ一巡するならこのボタンです。",
     "huntAll": "公式ページをすべて探す",
     "huntingOf": "{{name}}を確認中…",
     "openPage": "ページを開く",
@@ -76,7 +80,8 @@
     "labPage": "研究室の公式URL",
     "anythingElse": "ほかに伝えたいこと",
     "extraPlaceholder": "大学推薦MEXT、研究生から、学部の研究…",
-    "professorTemplate": "教授のひな型",
+    "coldMessage": "教授への短い手紙",
+    "professorTemplate": "教授への詳しい手紙",
     "admissionsTemplate": "入学のひな型",
     "aiProfessor": "AIで教授へ",
     "aiAdmissions": "AIで入学へ",
@@ -105,5 +110,41 @@
     "apply": "応募",
     "window": "受付開始",
     "emailProfs": "今すぐロボットの教授へ。大学推薦MEXTが本線です。大使館2027は終了。"
+  },
+  "live": {
+    "title": "公式ページを自動確認",
+    "checking": "確認中",
+    "ready": "自動更新",
+    "last": "最終確認",
+    "never": "開始…",
+    "dates": "いま見えた日付",
+    "emails": "いま見えた公開メール",
+    "waiting": "最初の確認が公式ページを読んでいます。このまま開いておいてください。"
+  },
+  "recommend": {
+    "title": "推薦してくれる人",
+    "intro": "推薦状は、あなたの研究を知っている人が書きます。事務は送り方を教えるだけです。公式窓口と、見ている公式ページに載っている宛先だけを残します。",
+    "yourRefs": "いまの教員",
+    "yourRefsIntro": "本庄と大学推薦のために、学校の教員を二人登録してください。そのメールはあなたが入れるものです。かき集めません。",
+    "refName": "名前",
+    "refEmail": "メール",
+    "refRole": "立場",
+    "refOrg": "大学・専攻",
+    "saveRef": "推薦者を保存",
+    "remove": "削除",
+    "noPublicEmail": "公開inboxはありません。公式ページを開いてください。",
+    "liveTitle": "公式ページの公開メール",
+    "liveIntro": "許可した .ac.jp / .go.jp / 財団のページで見つかった宛先です。",
+    "liveEmpty": "まだありません。公式ページを読んでいる間、サイトを開いたままにしてください。"
+  },
+  "pager": {
+    "prev": "前へ",
+    "next": "次へ",
+    "showing": "{{page}} / {{pages}}ページ · {{total}}件"
+  },
+  "search": {
+    "label": "検索",
+    "placeholder": "奨学金、研究室、メール、ページ…",
+    "hunting": "一致する公式ページを確認中…"
   }
 }

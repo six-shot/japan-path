@@ -39,6 +39,26 @@ export type Contact = {
   notes?: string;
 };
 
+export type Recommender = {
+  id: string;
+  name: string;
+  role: string;
+  organization: string;
+  email: string;
+  page?: string;
+  helps: string;
+  notes?: string;
+};
+
+export type PublicEmail = {
+  id: string;
+  name: string;
+  email: string;
+  page: string;
+  title: string;
+  notes?: string;
+};
+
 export type WatchItem = {
   id: string;
   title: string;
@@ -54,6 +74,22 @@ export type Finding = {
   emails: string[];
   dates: string[];
   signals: string[];
+  links?: string[];
+};
+
+export type LiveStatus = {
+  running: boolean;
+  lastAt: string | null;
+  lastTitle: string;
+  lastSummary: string;
+};
+
+export type Referee = {
+  id: string;
+  name: string;
+  email: string;
+  role: string;
+  org: string;
 };
 
 export type SentMail = {

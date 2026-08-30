@@ -70,5 +70,47 @@
     "title": "Rotary Yoneyama",
     "url": "https://www.rotary-yoneyama.or.jp/english/",
     "why": "Private scholarship often used after you have a host lab."
+  },
+  {
+    "id": "jsk-lab",
+    "title": "JSK Robotics Laboratory",
+    "url": "https://www.jsk.t.u-tokyo.ac.jp/",
+    "why": "Official humanoid lab page. Public contacts only."
+  },
+  {
+    "id": "utokyo-ist-research-students",
+    "title": "UTokyo IST research students",
+    "url": "https://www.i.u-tokyo.ac.jp/edu/entra/research_students_e.shtml",
+    "why": "Supervisor approval and research-student path."
+  },
+  {
+    "id": "jsk-access",
+    "title": "JSK lab access / contact",
+    "url": "https://www.jsk.t.u-tokyo.ac.jp/access.html",
+    "why": "Official lab page often lists a public office address."
+  },
+  {
+    "id": "tohoku-eng-admission",
+    "title": "Tohoku Engineering admissions",
+    "url": "https://www.eng.tohoku.ac.jp/english/admission/",
+    "why": "Official graduate admission inbox."
+  },
+  {
+    "id": "osaka-es-admission",
+    "title": "Osaka Engineering Science admissions",
+    "url": "https://www.es.osaka-u.ac.jp/en/admission/",
+    "why": "Official graduate admission inbox."
+  },
+  {
+    "id": "naist-prospective",
+    "title": "NAIST prospective students",
+    "url": "https://www.naist.jp/en/international_students/prospective_students/",
+    "why": "Official international student contact."
+  },
+  {
+    "id": "kyoto-eng-admissions",
+    "title": "Kyoto Engineering admissions",
+    "url": "https://www.t.kyoto-u.ac.jp/en/admissions",
+    "why": "Official graduate admission inbox."
   }
 ]

@@ -5,9 +5,12 @@
     "money": "Money",
     "schools": "Schools",
     "emails": "Emails",
+    "recommend": "Recommend",
     "hunt": "Hunt",
     "letters": "Letters",
-    "language": "Language"
+    "language": "Language",
+    "menu": "Menu",
+    "close": "Close"
   },
   "hero": {
     "stamp": "Your funded path",
@@ -46,16 +49,17 @@
   },
   "emails": {
     "title": "Official emails",
-    "intro": "These are published office addresses, not harvested professor lists. Paste one lab page below to read emails on that page only.",
+    "intro": "These inboxes are published on official pages. Many lab sites use a form and do not print a professor address in the HTML — those stay on the lab page. Paste one official URL below to read whatever that page publishes.",
     "sourcePage": "Source page",
     "pullTitle": "Pull emails from one official page",
     "readPage": "Read page",
     "reading": "Reading…",
-    "savedFromPages": "Saved from pages"
+    "savedFromPages": "Saved from pages",
+    "liveNote": "Found on an official page during live search."
   },
   "hunt": {
     "title": "Hunt",
-    "intro": "Scan official scholarship and university pages. New emails, dates, and openings are saved here. Turn on notifications if you want a ping.",
+    "intro": "The site also reads these official pages in the background. Use this button if you want a round now.",
     "huntAll": "Hunt all official pages",
     "huntingOf": "Hunting {{name}}…",
     "openPage": "Open page",
@@ -76,7 +80,8 @@
     "labPage": "Lab page (official URL)",
     "anythingElse": "Anything else to mention",
     "extraPlaceholder": "MEXT university recommendation, research student first, your undergrad project…",
-    "professorTemplate": "Professor template",
+    "coldMessage": "Cold message to professor",
+    "professorTemplate": "Full professor letter",
     "admissionsTemplate": "Admissions template",
     "aiProfessor": "AI professor letter",
     "aiAdmissions": "AI admissions letter",
@@ -105,5 +110,41 @@
     "apply": "Apply",
     "window": "Window opening",
     "emailProfs": "Email robotics professors now for MEXT university recommendation. Embassy 2027 is closed."
+  },
+  "live": {
+    "title": "Live official pages",
+    "checking": "checking now",
+    "ready": "auto-updating",
+    "last": "Last check",
+    "never": "starting…",
+    "dates": "Dates just seen",
+    "emails": "Public emails just seen",
+    "waiting": "First round is reading official pages. Stay on the site."
+  },
+  "recommend": {
+    "title": "Who can recommend you",
+    "intro": "Recommendation letters come from people who know your work. Offices only tell you how to send them. Japan Path keeps official inboxes and any address published on an official page you already watch.",
+    "yourRefs": "Your lecturers",
+    "yourRefsIntro": "Add two people at your school who can write for Honjo and university recommendation. Their emails are yours to save — they are not scraped.",
+    "refName": "Name",
+    "refEmail": "Email",
+    "refRole": "Role",
+    "refOrg": "School / department",
+    "saveRef": "Save referee",
+    "remove": "Remove",
+    "noPublicEmail": "No public inbox — open the official page and write from there.",
+    "liveTitle": "Public emails from official pages",
+    "liveIntro": "These appeared on allowlisted .ac.jp / .go.jp / foundation pages during the live check.",
+    "liveEmpty": "None yet. Keep the site open while it reads official pages."
+  },
+  "pager": {
+    "prev": "Prev",
+    "next": "Next",
+    "showing": "Page {{page}} of {{pages}} · {{total}} results"
+  },
+  "search": {
+    "label": "Search",
+    "placeholder": "Search awards, labs, emails, pages…",
+    "hunting": "Searching official pages that match…"
   }
 }

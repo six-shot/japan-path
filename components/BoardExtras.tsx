@@ -10,14 +10,19 @@ export function BoardExtras() {
   const [finds, setFinds] = useState(0);
 
   useEffect(() => {
-    const mail = store.mail().filter((row) => !row.replied);
-    const now = Date.now();
-    setFollowups(
-      mail
-        .filter((row) => now - Date.parse(row.sentAt) > 14 * 86400000)
-        .map((row) => t("board.followUpLine", { name: row.name, to: row.to, subject: row.subject })),
-    );
-    setFinds(store.findings().length);
+    const refresh = () => {
+      const mail = store.mail().filter((row) => !row.replied);
+      const now = Date.now();
+      setFollowups(
+        mail
+          .filter((row) => now - Date.parse(row.sentAt) > 14 * 86400000)
+          .map((row) => t("board.followUpLine", { name: row.name, to: row.to, subject: row.subject })),
+      );
+      setFinds(store.findings().length);
+    };
+    refresh();
+    window.addEventListener("japan-path-live", refresh);
+    return () => window.removeEventListener("japan-path-live", refresh);
   }, [t]);
 
   if (!followups.length && !finds) return null;

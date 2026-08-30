@@ -15,7 +15,7 @@ const config: Config = {
       },
       fontFamily: {
         display: ["var(--font-bebas)", "Impact", "sans-serif"],
-        serif: ["var(--font-bebas)", "Impact", "sans-serif"],
+        serif: ["Avenir Next", "Hiragino Sans", "Helvetica Neue", "sans-serif"],
         sans: ["Avenir Next", "Hiragino Sans", "Helvetica Neue", "sans-serif"],
       },
     },

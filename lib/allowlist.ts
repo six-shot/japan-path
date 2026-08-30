@@ -9,7 +9,9 @@ const SUFFIXES = [
   "mofa.go.jp",
   "hisf.or.jp",
   "rotary-yoneyama.or.jp",
+  "waseda.jp",
   "oist.jp",
+  "naist.jp",
   "aist.go.jp",
   "riken.jp",
 ];

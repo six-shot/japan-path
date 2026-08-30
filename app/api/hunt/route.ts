@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { hostAllowed } from "@/lib/allowlist";
-import { analyze, visibleText } from "@/lib/extract";
+import { analyze } from "@/lib/extract";
 
 export const runtime = "nodejs";
 export const maxDuration = 15;
@@ -29,8 +29,7 @@ export async function POST(request: Request) {
   }
 
   const html = await response.text();
-  const text = visibleText(html);
-  const analysis = analyze(text);
+  const analysis = analyze(html, url, hostAllowed);
   return NextResponse.json({
     title: body?.title || url,
     url,

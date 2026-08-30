@@ -1,14 +1,19 @@
 "use client";
 
+import { useState } from "react";
 import { nextActions, rankScholarships } from "@/lib/calendar";
 import { scholarships } from "@/lib/content";
 import { BoardExtras } from "@/components/BoardExtras";
+import { LivePulse } from "@/components/LivePulse";
+import { Pager, pageRows } from "@/components/Pager";
 import { useTranslation } from "react-i18next";
 import Link from "next/link";
 
 export default function Page() {
   const { t } = useTranslation();
+  const [page, setPage] = useState(1);
   const ranked = rankScholarships(scholarships);
+  const { rows, pages, current } = pageRows(ranked, page);
   const actions = nextActions(scholarships, [], {
     honjo: t("actions.honjo"),
     tcens: t("actions.tcens"),
@@ -19,12 +24,12 @@ export default function Page() {
 
   return (
     <div className="space-y-8">
-      <section className="band rounded-2xl px-6 py-8 text-center">
+      <section className="border-b border-black/10 pb-6">
         <p className="stamp">{t("hero.stamp")}</p>
-        <h2 className="mx-auto mt-2 max-w-3xl font-serif text-3xl leading-tight">{t("hero.title")}</h2>
-        <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed">{t("hero.body")}</p>
-        <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-          <Link href="/hunt" className="btn-on-red">
+        <h2 className="mt-2 max-w-3xl text-2xl leading-snug md:text-3xl">{t("hero.title")}</h2>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink/70">{t("hero.body")}</p>
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <Link href="/hunt" className="btn-red">
             {t("hero.huntPages")}
           </Link>
           <Link href="/letters" className="btn-on-red-ghost">
@@ -44,17 +49,19 @@ export default function Page() {
         </ol>
       </section>
 
+      <LivePulse />
+
       <BoardExtras />
 
       <section>
-        <div className="flex items-end justify-between">
+        <div className="flex flex-wrap items-end justify-between gap-2">
           <h3 className="font-serif text-xl">{t("board.windows")}</h3>
           <Link href="/scholarships" className="ink-link text-sm underline">
             {t("board.allAwards")}
           </Link>
         </div>
         <div className="mt-3 grid gap-3">
-          {ranked.slice(0, 6).map((row) => (
+          {rows.map((row) => (
             <article key={row.id} className={`card urgency-${row.urgency} px-4 py-4`}>
               <p className="stamp text-stamp">
                 {t(`urgency.${row.urgency}`)} · {row.kind}
@@ -72,6 +79,7 @@ export default function Page() {
             </article>
           ))}
         </div>
+        <Pager page={current} pages={pages} total={ranked.length} onChange={setPage} />
       </section>
     </div>
   );

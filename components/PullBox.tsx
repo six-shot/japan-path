@@ -49,7 +49,7 @@ export function PullBox() {
           value={url}
           onChange={(event) => setUrl(event.target.value)}
         />
-        <button disabled={busy} onClick={pull} className="btn-red rounded-lg px-4 py-2 text-sm disabled:opacity-50">
+        <button disabled={busy} onClick={pull} className="btn-red w-full shrink-0 rounded-lg px-4 py-2 text-sm disabled:opacity-50 sm:w-auto">
           {busy ? t("emails.reading") : t("emails.readPage")}
         </button>
       </div>
@@ -73,7 +73,7 @@ export function PullBox() {
           <p className="stamp text-pine">{t("emails.savedFromPages")}</p>
           <ul className="mt-2 space-y-1 text-sm">
             {saved.map((row) => (
-              <li key={row.email}>
+              <li key={row.email} className="break-all">
                 {row.email} · {row.page}
               </li>
             ))}

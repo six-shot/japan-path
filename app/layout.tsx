@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Bebas_Neue, Noto_Sans_JP } from "next/font/google";
 import { I18nProvider } from "@/components/I18nProvider";
 import { Shell } from "@/components/Shell";
@@ -19,6 +19,11 @@ const noto = Noto_Sans_JP({
 export const metadata: Metadata = {
   title: "Japan Path",
   description: "Funded robotics graduate study in Japan — scholarships, labs, official contacts, and letters.",
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

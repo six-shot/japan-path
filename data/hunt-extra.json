@@ -1,0 +1,22 @@
+[
+  { "id": "jsk-en", "title": "JSK English", "url": "https://www.jsk.t.u-tokyo.ac.jp/en/" },
+  { "id": "utokyo-ist-contact", "title": "UTokyo IST contact", "url": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml" },
+  { "id": "jaist-contact", "title": "JAIST admissions contact", "url": "https://www.jaist.ac.jp/english/admissions/" },
+  { "id": "oist-faculty", "title": "OIST research units", "url": "https://www.oist.jp/research/research-units" },
+  { "id": "science-tokyo-eng", "title": "Science Tokyo School of Engineering", "url": "https://www.isct.ac.jp/en/001/education/graduate-school" },
+  { "id": "tohoku-eng-faculty", "title": "Tohoku Engineering faculty", "url": "https://www.eng.tohoku.ac.jp/english/" },
+  { "id": "osaka-es-faculty", "title": "Osaka Engineering Science faculty", "url": "https://www.es.osaka-u.ac.jp/en/" },
+  { "id": "waseda-fsci", "title": "Waseda FSci admissions", "url": "https://www.waseda.jp/fsci/en/admissions_gs/" },
+  { "id": "kyoto-eng-faculty", "title": "Kyoto Engineering faculty", "url": "https://www.t.kyoto-u.ac.jp/en" },
+  { "id": "nagoya-admissions", "title": "Nagoya admissions", "url": "https://en.nagoya-u.ac.jp/admissions/" },
+  { "id": "kyushu-isee", "title": "Kyushu ISEE", "url": "https://www.isee.kyushu-u.ac.jp/e/" },
+  { "id": "tsukuba-grad", "title": "Tsukuba graduate study", "url": "https://www.tsukuba.ac.jp/en/study-tsukuba/graduate/" },
+  { "id": "keio-st", "title": "Keio ST admissions", "url": "https://www.st.keio.ac.jp/en/admissions/" },
+  { "id": "naist-intl", "title": "NAIST international", "url": "https://www.naist.jp/en/international_students/prospective_students/" },
+  { "id": "ritsumeikan-admissions", "title": "Ritsumeikan admissions", "url": "https://en.ritsumei.ac.jp/admissions/" },
+  { "id": "study-in-japan-scholarships", "title": "Study in Japan scholarships", "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholarships/" },
+  { "id": "mext-scholarships", "title": "MEXT scholarships overview", "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext/" },
+  { "id": "jasso-index", "title": "JASSO scholarship index", "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/index.html" },
+  { "id": "honjo-en", "title": "Honjo foreign students", "url": "https://www.hisf.or.jp/en/scholarship/foreigner/" },
+  { "id": "rotary-en", "title": "Rotary Yoneyama English", "url": "https://www.rotary-yoneyama.or.jp/english/" }
+]

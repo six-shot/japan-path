@@ -1,0 +1,50 @@
+[
+  {
+    "id": "honjo-info",
+    "name": "Honjo International Scholarship Foundation",
+    "email": "info@hisf.or.jp",
+    "page": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+    "title": "Honjo — recommenders and applicants",
+    "notes": "Official foundation inbox. Recommenders send letters here. Opens 1 Sep 2026."
+  },
+  {
+    "id": "embassy-abuja",
+    "name": "MEXT Desk, Embassy of Japan in Nigeria",
+    "email": "generalinfo@la.mofa.go.jp",
+    "page": "https://www.ng.emb-japan.go.jp/itpr_en/edu.html",
+    "title": "Embassy Abuja — questions only",
+    "notes": "Published embassy contact. 2027 cycle is closed. Do not email the application."
+  },
+  {
+    "id": "utokyo-ist-admissions",
+    "name": "UTokyo IST Admissions Office",
+    "email": "johoriko.t@gs.mail.u-tokyo.ac.jp",
+    "page": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+    "title": "UTokyo IST admissions",
+    "notes": "Read live from the official 2027 admission page."
+  },
+  {
+    "id": "utokyo-ist-oir",
+    "name": "UTokyo IST Office of International Relations",
+    "email": "istoir.t@gs.mail.u-tokyo.ac.jp",
+    "page": "https://www.i.u-tokyo.ac.jp/edu/entra/research_students_e.shtml",
+    "title": "UTokyo IST research students",
+    "notes": "Read live from the official research-student page. Get a professor's consent first."
+  },
+  {
+    "id": "jaist-admissions",
+    "name": "JAIST Admissions",
+    "email": "nyushi@ml.jaist.ac.jp",
+    "page": "https://www.jaist.ac.jp/english/admissions/",
+    "title": "JAIST MEXT / admissions",
+    "notes": "Official JAIST admissions inbox for university recommendation."
+  },
+  {
+    "id": "oist-admissions",
+    "name": "OIST Admissions",
+    "email": "admissions@oist.jp",
+    "page": "https://admissions.oist.jp/",
+    "title": "OIST funded PhD",
+    "notes": "Official OIST admissions inbox."
+  }
+]

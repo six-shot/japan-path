@@ -1,0 +1,81 @@
+[
+  {
+    "id": "your-lecturers",
+    "name": "Your current lecturers",
+    "role": "your referees",
+    "organization": "Your university in Nigeria",
+    "email": "",
+    "helps": "They write the recommendation letters Honjo and universities ask for.",
+    "notes": "Add two lecturers who know your robotics work. Save them on this page. Japan Path cannot invent their emails."
+  },
+  {
+    "id": "host-professor",
+    "name": "A host professor in Japan",
+    "role": "future supervisor",
+    "organization": "Robotics lab (.ac.jp page)",
+    "email": "",
+    "page": "https://www.jsk.t.u-tokyo.ac.jp/",
+    "helps": "They recommend you for MEXT university recommendation after they agree to host you.",
+    "notes": "Write the professor first. Open the official lab page, then use Hunt if the address is published there."
+  },
+  {
+    "id": "honjo-office",
+    "name": "Honjo International Scholarship Foundation",
+    "role": "foundation",
+    "organization": "HISF",
+    "email": "info@hisf.or.jp",
+    "page": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+    "helps": "Your recommenders send their letters here. Ask them process questions at this inbox.",
+    "notes": "Opens 1 September 2026. Deadline 31 October 2026."
+  },
+  {
+    "id": "embassy-nigeria-mext",
+    "name": "MEXT Desk, Embassy of Japan in Nigeria",
+    "role": "embassy",
+    "organization": "Embassy of Japan in Abuja",
+    "email": "generalinfo@la.mofa.go.jp",
+    "page": "https://www.ng.emb-japan.go.jp/itpr_en/edu.html",
+    "helps": "Questions about the next embassy MEXT cycle (2028). They do not write academic recommendation letters.",
+    "notes": "2027 embassy cycle is closed. Questions only — applications are hard copy in Abuja."
+  },
+  {
+    "id": "utokyo-ist-oir",
+    "name": "UTokyo IST Office of International Relations",
+    "role": "international office",
+    "organization": "The University of Tokyo — IST",
+    "email": "istoir.t@gs.mail.u-tokyo.ac.jp",
+    "page": "https://www.i.u-tokyo.ac.jp/edu/entra/research_students_e.shtml",
+    "helps": "Research-student path. They tell you how a supervisor’s approval and recommendation works.",
+    "notes": "Get informal consent from a professor before you write this office."
+  },
+  {
+    "id": "utokyo-ist-admissions",
+    "name": "UTokyo IST Admissions Office",
+    "role": "admissions",
+    "organization": "The University of Tokyo — IST",
+    "email": "johoriko.t@gs.mail.u-tokyo.ac.jp",
+    "page": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+    "helps": "Master’s / doctoral entrance. Ask how faculty recommendation is submitted.",
+    "notes": "Official 2027 admission guide inbox."
+  },
+  {
+    "id": "jaist-admissions",
+    "name": "JAIST Admissions",
+    "role": "admissions",
+    "organization": "JAIST",
+    "email": "nyushi@ml.jaist.ac.jp",
+    "page": "https://www.jaist.ac.jp/english/admissions/",
+    "helps": "MEXT university recommendation through JAIST. Ask after a faculty member agrees.",
+    "notes": "English-friendly national institute."
+  },
+  {
+    "id": "oist-admissions",
+    "name": "OIST Admissions",
+    "role": "admissions",
+    "organization": "OIST",
+    "email": "admissions@oist.jp",
+    "page": "https://admissions.oist.jp/",
+    "helps": "Fully funded PhD. They will tell you who must recommend you.",
+    "notes": "English campus. Not a classic robotics school — only if a unit matches."
+  }
+]
