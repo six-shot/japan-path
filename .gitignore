@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/state/
+data/profile.yaml
+data/outreach.json
+data/contacts.local.json
+*.log
+.DS_Store
+.env
+.env.local
+node_modules/
+.next/
+out/
+.vercel
+next-env.d.ts

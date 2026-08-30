@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background: #f3eee4;
+  color: #1a2438;
+  font-family: var(--font-vt323), ui-monospace, monospace;
+  font-size: 20px;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+h4,
+nav a,
+.stamp {
+  font-family: var(--font-vt323), ui-monospace, monospace;
+  letter-spacing: 0.02em;
+}
+
+.stamp {
+  letter-spacing: 0.12em;
+  font-size: 16px;
+}
+
+.urgency-today {
+  border-left: 5px solid #9b2d2d;
+}
+.urgency-soon {
+  border-left: 5px solid #c45c26;
+}
+.urgency-upcoming {
+  border-left: 5px solid #2c5f4e;
+}
+.urgency-later,
+.urgency-watch,
+.urgency-passed {
+  border-left: 5px solid #c9c1b2;
+}

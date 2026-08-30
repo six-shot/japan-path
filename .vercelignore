@@ -1,0 +1,6 @@
+.venv
+data/state
+data/profile.yaml
+__pycache__
+*.pyc
+.cursor

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "embassy-nigeria-mext",
+    "name": "MEXT Desk, Embassy of Japan in Nigeria",
+    "role": "embassy",
+    "organization": "Embassy of Japan in Abuja",
+    "email": "generalinfo@la.mofa.go.jp",
+    "page": "https://www.ng.emb-japan.go.jp/itpr_ja/howtobook.html",
+    "notes": "Questions only. Applications are hard copy to No. 9 Bobo Street, Maitama, Abuja. 2027 embassy cycle is closed.",
+    "source": "official embassy page"
+  },
+  {
+    "id": "honjo-office",
+    "name": "Honjo International Scholarship Foundation",
+    "role": "foundation",
+    "organization": "HISF",
+    "email": "info@hisf.or.jp",
+    "page": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+    "notes": "2027 foreign-student scholarship. Recommenders also send letters here.",
+    "source": "official foundation guideline"
+  },
+  {
+    "id": "utokyo-ist-admissions",
+    "name": "UTokyo IST Admissions Office",
+    "role": "admissions",
+    "organization": "The University of Tokyo — IST",
+    "email": "johoriko.t@gs.mail.u-tokyo.ac.jp",
+    "page": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+    "notes": "Master's / doctoral entrance. For research-student process also see istoir.t@gs.mail.u-tokyo.ac.jp.",
+    "source": "official 2027 admission guide"
+  },
+  {
+    "id": "utokyo-ist-oir",
+    "name": "UTokyo IST Office of International Relations",
+    "role": "international office",
+    "organization": "The University of Tokyo — IST",
+    "email": "istoir.t@gs.mail.u-tokyo.ac.jp",
+    "page": "https://www.i.u-tokyo.ac.jp/edu/entra/research_students_e.shtml",
+    "notes": "Research-student (kenkyusei) inquiries. Get a supervisor's approval first.",
+    "source": "official research-student guide"
+  },
+  {
+    "id": "jaist-admissions",
+    "name": "JAIST Admissions",
+    "role": "admissions",
+    "organization": "JAIST",
+    "email": "nyushi@ml.jaist.ac.jp",
+    "page": "https://www.jaist.ac.jp/english/admissions/",
+    "notes": "MEXT university recommendation and general admissions.",
+    "source": "official admissions site"
+  },
+  {
+    "id": "oist-admissions",
+    "name": "OIST Admissions",
+    "role": "admissions",
+    "organization": "OIST",
+    "email": "admissions@oist.jp",
+    "page": "https://admissions.oist.jp/",
+    "notes": "Fully funded PhD. English campus.",
+    "source": "official admissions site"
+  }
+]

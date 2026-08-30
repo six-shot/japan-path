@@ -1,0 +1,74 @@
+[
+  {
+    "id": "study-in-japan-mext",
+    "title": "Study in Japan — MEXT applications",
+    "url": "https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html",
+    "why": "Official MEXT research-student forms and yearly opening."
+  },
+  {
+    "id": "study-in-japan-scholarships",
+    "title": "Study in Japan — scholarship overview",
+    "url": "https://www.studyinjapan.go.jp/en/planning/scholarships/about-scholarships/",
+    "why": "Official map of government, JASSO, and private awards."
+  },
+  {
+    "id": "embassy-nigeria-edu",
+    "title": "Embassy of Japan in Nigeria — education / MEXT",
+    "url": "https://www.ng.emb-japan.go.jp/itpr_en/edu.html",
+    "why": "Next embassy MEXT cycle for Nigerian applicants."
+  },
+  {
+    "id": "embassy-nigeria-home",
+    "title": "Embassy of Japan in Nigeria — home",
+    "url": "https://www.ng.emb-japan.go.jp/itprtop_en/index.html",
+    "why": "MEXT announcements appear under What's New."
+  },
+  {
+    "id": "jasso-scholarships",
+    "title": "JASSO scholarships",
+    "url": "https://www.jasso.go.jp/en/ryugaku/scholarship_j/index.html",
+    "why": "Honors scholarship and exchange support."
+  },
+  {
+    "id": "honjo",
+    "title": "Honjo International Scholarship",
+    "url": "https://www.hisf.or.jp/en/scholarship/foreigner/",
+    "why": "Application is opening 1 September 2026."
+  },
+  {
+    "id": "utokyo-ist-admissions",
+    "title": "UTokyo IST admissions",
+    "url": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+    "why": "Master's / PhD / research-student robotics path."
+  },
+  {
+    "id": "utokyo-eng-admissions",
+    "title": "UTokyo Engineering admissions",
+    "url": "https://www.t.u-tokyo.ac.jp/en/study-at-utokyo/soe/apply/guideline",
+    "why": "Guidelines and MEXT placement dates."
+  },
+  {
+    "id": "science-tokyo-admissions",
+    "title": "Institute of Science Tokyo admissions",
+    "url": "https://www.isct.ac.jp/en/001/education/graduate-school/admissions",
+    "why": "Former Tokyo Tech robotics graduate entry."
+  },
+  {
+    "id": "jaist-admissions",
+    "title": "JAIST admissions",
+    "url": "https://www.jaist.ac.jp/english/admissions/",
+    "why": "MEXT university recommendation deadlines."
+  },
+  {
+    "id": "oist-admissions",
+    "title": "OIST PhD admissions",
+    "url": "https://admissions.oist.jp/",
+    "why": "Fully funded PhD; dates change yearly."
+  },
+  {
+    "id": "rotary-yoneyama",
+    "title": "Rotary Yoneyama",
+    "url": "https://www.rotary-yoneyama.or.jp/english/",
+    "why": "Private scholarship often used after you have a host lab."
+  }
+]

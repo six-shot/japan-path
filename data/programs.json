@@ -1,0 +1,170 @@
+[
+  {
+    "id": "utokyo-ist",
+    "university": "The University of Tokyo",
+    "school": "Graduate School of Information Science and Technology",
+    "focus": "Humanoids, intelligent systems, mechano-informatics (JSK / Inaba lineage)",
+    "english_friendly": true,
+    "admissions_url": "https://www.i.u-tokyo.ac.jp/edu/entra/entra_e.shtml",
+    "faculty_url": "https://www.i.u-tokyo.ac.jp/research/labs_e.shtml",
+    "admissions_email": "johoriko.t@gs.mail.u-tokyo.ac.jp",
+    "intl_email": "istoir.t@gs.mail.u-tokyo.ac.jp",
+    "labs": [
+      {
+        "name": "JSK Robotics Laboratory",
+        "url": "https://www.jsk.t.u-tokyo.ac.jp/",
+        "note": "Famous humanoid / IRT lab. Contact a current professor via the lab site, not a generic inbox."
+      }
+    ],
+    "notes": "You must get a supervisor's informal consent before applying as a research student."
+  },
+  {
+    "id": "utokyo-eng",
+    "university": "The University of Tokyo",
+    "school": "Graduate School of Engineering",
+    "focus": "Mechanical engineering, mechano-informatics, control, robotics",
+    "english_friendly": true,
+    "admissions_url": "https://www.t.u-tokyo.ac.jp/en/study-at-utokyo/soe/apply/guideline",
+    "faculty_url": "https://www.t.u-tokyo.ac.jp/en/soe",
+    "admissions_email": "",
+    "contact_form": "https://www.t.u-tokyo.ac.jp/en/about/info/contact/examination-graduate-school",
+    "mext_embassy_page": "https://www.t.u-tokyo.ac.jp/en/soe",
+    "notes": "MEXT embassy placement for Engineering uses T-cens. 2027 intake account/data deadlines were around 1–2 September 2026."
+  },
+  {
+    "id": "science-tokyo",
+    "university": "Institute of Science Tokyo",
+    "school": "School of Engineering (former Tokyo Tech)",
+    "focus": "Humanoids, field robots, control, HRP-series lineage",
+    "english_friendly": true,
+    "admissions_url": "https://www.isct.ac.jp/en/001/education/graduate-school/admissions",
+    "faculty_url": "https://www.isct.ac.jp/en",
+    "admissions_email": "",
+    "notes": "Tokyo Institute of Technology merged into Institute of Science Tokyo. Search current faculty pages for robotics labs."
+  },
+  {
+    "id": "tohoku-eng",
+    "university": "Tohoku University",
+    "school": "Graduate School of Engineering",
+    "focus": "Field robotics, rescue robots, human-robot interaction",
+    "english_friendly": true,
+    "admissions_url": "https://www.eng.tohoku.ac.jp/english/admission/",
+    "faculty_url": "https://www.eng.tohoku.ac.jp/english/",
+    "admissions_email": "",
+    "notes": "Very strong robotics reputation. English-track options exist; email a matching professor first."
+  },
+  {
+    "id": "osaka-eng",
+    "university": "Osaka University",
+    "school": "Graduate School of Engineering Science",
+    "focus": "Cognitive robotics, androids, developmental robotics",
+    "english_friendly": true,
+    "admissions_url": "https://www.es.osaka-u.ac.jp/en/admission/",
+    "faculty_url": "https://www.es.osaka-u.ac.jp/en/",
+    "admissions_email": "",
+    "notes": "Ishiguro / Asada lineage labs. Read recent papers before writing."
+  },
+  {
+    "id": "waseda-cse",
+    "university": "Waseda University",
+    "school": "Graduate School of Creative Science and Engineering",
+    "focus": "Humanoid robotics (WABOT lineage), medical and assistive robots",
+    "english_friendly": true,
+    "admissions_url": "https://www.waseda.jp/fsci/en/admissions_gs/",
+    "faculty_url": "https://www.waseda.jp/fsci/en/",
+    "admissions_email": "",
+    "notes": "Private university. Ask about tuition waiver + MEXT university recommendation."
+  },
+  {
+    "id": "kyoto-eng",
+    "university": "Kyoto University",
+    "school": "Graduate School of Engineering",
+    "focus": "Control, intelligent systems, mechanical systems",
+    "english_friendly": true,
+    "admissions_url": "https://www.t.kyoto-u.ac.jp/en/admissions",
+    "faculty_url": "https://www.t.kyoto-u.ac.jp/en",
+    "admissions_email": ""
+  },
+  {
+    "id": "nagoya-eng",
+    "university": "Nagoya University",
+    "school": "Graduate School of Engineering",
+    "focus": "Automotive robotics, mechatronics, intelligent systems",
+    "english_friendly": true,
+    "admissions_url": "https://en.nagoya-u.ac.jp/admissions/",
+    "faculty_url": "https://en.nagoya-u.ac.jp/",
+    "admissions_email": ""
+  },
+  {
+    "id": "kyushu-isee",
+    "university": "Kyushu University",
+    "school": "Graduate School of Information Science and Electrical Engineering",
+    "focus": "Intelligent robots, vision, control",
+    "english_friendly": true,
+    "admissions_url": "https://www.isee.kyushu-u.ac.jp/e/",
+    "faculty_url": "https://www.kyushu-u.ac.jp/en/",
+    "admissions_email": ""
+  },
+  {
+    "id": "tsukuba-sie",
+    "university": "University of Tsukuba",
+    "school": "Degree Programs in Systems and Information Engineering",
+    "focus": "Human-robot interaction, intelligent robots, cybernics",
+    "english_friendly": true,
+    "admissions_url": "https://www.tsukuba.ac.jp/en/study-tsukuba/graduate/",
+    "faculty_url": "https://www.tsukuba.ac.jp/en/",
+    "admissions_email": ""
+  },
+  {
+    "id": "keio-st",
+    "university": "Keio University",
+    "school": "Graduate School of Science and Technology",
+    "focus": "Robotics, intelligent systems, haptics",
+    "english_friendly": true,
+    "admissions_url": "https://www.st.keio.ac.jp/en/admissions/",
+    "faculty_url": "https://www.st.keio.ac.jp/en/",
+    "admissions_email": ""
+  },
+  {
+    "id": "jaist",
+    "university": "Japan Advanced Institute of Science and Technology (JAIST)",
+    "school": "School of Information Science",
+    "focus": "Intelligent robotics, IoT, AI systems",
+    "english_friendly": true,
+    "admissions_url": "https://www.jaist.ac.jp/english/admissions/",
+    "faculty_url": "https://www.jaist.ac.jp/english/",
+    "admissions_email": "nyushi@ml.jaist.ac.jp",
+    "notes": "English-friendly national institute. MEXT university-recommendation cycles often run in summer–autumn."
+  },
+  {
+    "id": "naist",
+    "university": "Nara Institute of Science and Technology (NAIST)",
+    "school": "Graduate School of Science and Technology",
+    "focus": "Intelligent systems, robotics-adjacent CS/EE",
+    "english_friendly": true,
+    "admissions_url": "https://www.naist.jp/en/international_students/prospective_students/",
+    "faculty_url": "https://www.naist.jp/en/",
+    "admissions_email": ""
+  },
+  {
+    "id": "oist",
+    "university": "Okinawa Institute of Science and Technology (OIST)",
+    "school": "PhD program (fully funded)",
+    "focus": "Interdisciplinary science; some robotics / embodied AI units",
+    "english_friendly": true,
+    "admissions_url": "https://admissions.oist.jp/",
+    "faculty_url": "https://www.oist.jp/research/research-units",
+    "admissions_email": "admissions@oist.jp",
+    "notes": "All PhD students are funded. Not a classic robotics school, but strong if a unit matches your topic."
+  },
+  {
+    "id": "ritsumeikan",
+    "university": "Ritsumeikan University",
+    "school": "Graduate School of Information Science and Engineering",
+    "focus": "Robotics, intelligent systems",
+    "english_friendly": true,
+    "admissions_url": "https://en.ritsumei.ac.jp/admissions/",
+    "faculty_url": "https://en.ritsumei.ac.jp/",
+    "admissions_email": ""
+  }
+]

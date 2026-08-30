@@ -1,0 +1,39 @@
+# Japan robotics study tracker
+notify_days_before: [60, 30, 14, 7, 3, 1]
+follow_up_after_days: 14
+max_pages_per_check: 12
+request_delay_seconds: 2.0
+user_agent: JapanStudyTracker/1.0 (personal academic planning)
+
+# Live hunt: the board refreshes every 3 seconds.
+# Official pages are fetched one-at-a-time, never faster than 90 seconds.
+live:
+  tick_seconds: 3
+  fetch_every_seconds: 120
+
+# macOS Notification Center is always used.
+# Optional: also email yourself a daily digest (fill these in).
+email_digest:
+  enabled: false
+  smtp_host: smtp.gmail.com
+  smtp_port: 587
+  username: ""
+  password: ""
+  from_address: ""
+  to_address: ""
+
+# Only official education / government / foundation domains are fetched.
+allowed_domain_suffixes:
+  - .ac.jp
+  - .go.jp
+  - .lg.jp
+  - studyinjapan.go.jp
+  - jasso.go.jp
+  - mext.go.jp
+  - emb-japan.go.jp
+  - mofa.go.jp
+  - hisf.or.jp
+  - rotary-yoneyama.or.jp
+  - oist.jp
+  - aist.go.jp
+  - riken.jp
