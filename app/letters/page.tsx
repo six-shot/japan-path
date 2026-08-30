@@ -1,12 +1,14 @@
+"use client";
+
 import { LettersPanel } from "@/components/LettersPanel";
+import { useTranslation } from "react-i18next";
 
 export default function LettersPage() {
+  const { t } = useTranslation();
   return (
     <div className="space-y-4">
-      <h2 className="font-serif text-3xl">Letters</h2>
-      <p className="max-w-2xl text-sm text-ink/70">
-        Use a template now. If you later add an API key, AI can rewrite each letter for that professor. Edit, send from your own mail, then log it.
-      </p>
+      <h2 className="font-serif text-3xl">{t("letters.title")}</h2>
+      <p className="max-w-2xl text-sm text-ink/70">{t("letters.intro")}</p>
       <LettersPanel />
     </div>
   );

@@ -4,10 +4,10 @@
 
 html,
 body {
-  background: #f3eee4;
-  color: #1a2438;
-  font-family: var(--font-vt323), ui-monospace, monospace;
-  font-size: 20px;
+  background: #f6f6f6;
+  color: #111111;
+  font-family: "Avenir Next", "Hiragino Sans", "Helvetica Neue", sans-serif;
+  font-size: 16px;
 }
 
 a {
@@ -20,26 +20,123 @@ h3,
 h4,
 nav a,
 .stamp {
-  font-family: var(--font-vt323), ui-monospace, monospace;
-  letter-spacing: 0.02em;
+  font-family: var(--font-bebas), Impact, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+html[lang="ja"] body {
+  font-family: var(--font-jp), "Hiragino Sans", sans-serif;
+}
+
+html[lang="ja"] h1,
+html[lang="ja"] h2,
+html[lang="ja"] h3,
+html[lang="ja"] h4,
+html[lang="ja"] nav a,
+html[lang="ja"] .stamp {
+  font-family: var(--font-jp), "Hiragino Sans", sans-serif;
+}
+
+html[lang="ja"] .logo {
+  font-family: var(--font-bebas), Impact, sans-serif;
+}
+
+html[lang="ja"] .stamp {
+  letter-spacing: 0.04em;
 }
 
 .stamp {
-  letter-spacing: 0.12em;
-  font-size: 16px;
+  letter-spacing: 0.16em;
+  font-size: 14px;
+  color: #bc002d;
 }
 
 .urgency-today {
-  border-left: 5px solid #9b2d2d;
+  border-left: 5px solid #BC002D;
 }
 .urgency-soon {
-  border-left: 5px solid #c45c26;
+  border-left: 5px solid #BC002D;
 }
 .urgency-upcoming {
-  border-left: 5px solid #2c5f4e;
+  border-left: 5px solid #e07a8a;
 }
 .urgency-later,
 .urgency-watch,
 .urgency-passed {
-  border-left: 5px solid #c9c1b2;
+  border-left: 5px solid #e5e5e5;
+}
+
+.hinomaru {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.hinomaru svg {
+  display: block;
+}
+
+.card {
+  background: #ffffff;
+  border: 2px solid #bc002d;
+  border-radius: 12px;
+}
+
+.band {
+  background-color: #bc002d !important;
+  color: #ffffff !important;
+}
+
+.band h1,
+.band h2,
+.band h3,
+.band p,
+.band a,
+.band .stamp {
+  color: #ffffff !important;
+}
+
+.band .btn-on-red {
+  display: inline-block;
+  background: #ffffff !important;
+  color: #bc002d !important;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.95rem;
+}
+
+.band .btn-on-red-ghost {
+  display: inline-block;
+  background: transparent !important;
+  color: #ffffff !important;
+  border: 2px solid #ffffff;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.95rem;
+}
+
+.btn-red {
+  background-color: #bc002d !important;
+  color: #ffffff !important;
+}
+
+.ink-link {
+  color: #bc002d !important;
+}
+
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  box-shadow: 0 2px 0 #8a0021;
+}
+
+main {
+  padding-top: 9.5rem;
 }

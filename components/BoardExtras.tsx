@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { store } from "@/lib/storage";
 
 export function BoardExtras() {
+  const { t } = useTranslation();
   const [followups, setFollowups] = useState<string[]>([]);
   const [finds, setFinds] = useState(0);
 
@@ -13,17 +15,17 @@ export function BoardExtras() {
     setFollowups(
       mail
         .filter((row) => now - Date.parse(row.sentAt) > 14 * 86400000)
-        .map((row) => `Follow up: ${row.name} <${row.to}> — ${row.subject}`),
+        .map((row) => t("board.followUpLine", { name: row.name, to: row.to, subject: row.subject })),
     );
     setFinds(store.findings().length);
-  }, []);
+  }, [t]);
 
   if (!followups.length && !finds) return null;
 
   return (
     <section className="grid gap-3 md:grid-cols-2">
-      <div className="rounded-xl bg-paper px-4 py-4 shadow-sm">
-        <p className="stamp text-stamp">Letters waiting</p>
+      <div className="card px-4 py-4">
+        <p className="stamp text-stamp">{t("board.lettersWaiting")}</p>
         {followups.length ? (
           <ul className="mt-2 space-y-1 text-sm">
             {followups.map((item) => (
@@ -31,12 +33,12 @@ export function BoardExtras() {
             ))}
           </ul>
         ) : (
-          <p className="mt-2 text-sm text-ink/60">No overdue follow-ups.</p>
+          <p className="mt-2 text-sm text-ink/60">{t("board.noFollowups")}</p>
         )}
       </div>
-      <div className="rounded-xl bg-paper px-4 py-4 shadow-sm">
-        <p className="stamp text-pine">Hunt log</p>
-        <p className="mt-2 text-sm">{finds} saved finding{finds === 1 ? "" : "s"}.</p>
+      <div className="card px-4 py-4">
+        <p className="stamp text-pine">{t("board.huntLog")}</p>
+        <p className="mt-2 text-sm">{t("board.findings", { count: finds })}</p>
       </div>
     </section>
   );

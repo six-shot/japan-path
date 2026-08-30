@@ -4,8 +4,10 @@ import { useEffect, useState } from "react";
 import { admissionsDraft, professorDraft } from "@/lib/drafts";
 import { defaultProfile, store } from "@/lib/storage";
 import type { Profile, SentMail } from "@/lib/types";
+import { useTranslation } from "react-i18next";
 
 export function LettersPanel() {
+  const { t } = useTranslation();
   const [profile, setProfile] = useState<Profile>(defaultProfile);
   const [person, setPerson] = useState("Okada");
   const [lab, setLab] = useState("JSK Lab");
@@ -56,7 +58,7 @@ export function LettersPanel() {
     });
     const data = (await response.json()) as { text?: string; model?: string; error?: string };
     if (!response.ok || !data.text) {
-      setError(data.error || "Could not write this letter.");
+      setError(data.error || t("letters.couldNotWrite"));
       setBusy(false);
       return;
     }
@@ -92,57 +94,57 @@ export function LettersPanel() {
 
   return (
     <div className="space-y-6">
-      <section className="grid gap-3 rounded-xl bg-paper p-5 shadow-sm md:grid-cols-2">
-        <Field label="Your name" value={profile.name} onChange={(name) => saveProfile({ ...profile, name })} />
-        <Field label="Your email" value={profile.email} onChange={(email) => saveProfile({ ...profile, email })} />
-        <Field label="Professor family name" value={person} onChange={setPerson} />
-        <Field label="Lab" value={lab} onChange={setLab} />
-        <Field label="University" value={university} onChange={setUniversity} />
-        <Field label="Paper you read" value={paper} onChange={setPaper} />
+      <section className="card grid gap-3 p-5 md:grid-cols-2">
+        <Field label={t("letters.yourName")} value={profile.name} onChange={(name) => saveProfile({ ...profile, name })} />
+        <Field label={t("letters.yourEmail")} value={profile.email} onChange={(email) => saveProfile({ ...profile, email })} />
+        <Field label={t("letters.professorName")} value={person} onChange={setPerson} />
+        <Field label={t("letters.labName")} value={lab} onChange={setLab} />
+        <Field label={t("letters.university")} value={university} onChange={setUniversity} />
+        <Field label={t("letters.paperRead")} value={paper} onChange={setPaper} />
         <div className="md:col-span-2">
-          <Field label="Lab page (official URL)" value={labUrl} onChange={setLabUrl} />
+          <Field label={t("letters.labPage")} value={labUrl} onChange={setLabUrl} />
         </div>
         <div className="md:col-span-2">
           <label className="block text-sm">
-            <span className="stamp text-ink/50">Anything else to mention</span>
+            <span className="stamp text-ink/50">{t("letters.anythingElse")}</span>
             <input
               className="mt-1 w-full rounded-lg border border-black/10 px-3 py-2"
               value={extra}
               onChange={(event) => setExtra(event.target.value)}
-              placeholder="MEXT university recommendation, research student first, your undergrad project…"
+              placeholder={t("letters.extraPlaceholder")}
             />
           </label>
         </div>
       </section>
 
       <div className="flex flex-wrap items-center gap-2">
-        <button className="rounded-full bg-ink px-4 py-2 text-sm text-washi" onClick={() => useStatic("professor")}>
-          Professor template
+        <button className="btn-red rounded-full px-4 py-2 text-sm" onClick={() => useStatic("professor")}>
+          {t("letters.professorTemplate")}
         </button>
         <button className="rounded-full border border-ink/20 px-4 py-2 text-sm" onClick={() => useStatic("admissions")}>
-          Admissions template
+          {t("letters.admissionsTemplate")}
         </button>
         {ready ? (
           <>
             <button
               disabled={busy}
-              className="rounded-full bg-persimmon px-4 py-2 text-sm text-white disabled:opacity-50"
+              className="btn-red rounded-full px-4 py-2 text-sm disabled:opacity-50"
               onClick={() => writeAi("professor")}
             >
-              {busy ? "Writing…" : "AI professor letter"}
+              {busy ? t("letters.writing") : t("letters.aiProfessor")}
             </button>
             <button
               disabled={busy}
               className="rounded-full border border-persimmon/40 px-4 py-2 text-sm disabled:opacity-50"
               onClick={() => writeAi("admissions")}
             >
-              AI admissions letter
+              {t("letters.aiAdmissions")}
             </button>
           </>
         ) : null}
       </div>
       {error ? <p className="text-sm text-stamp">{error}</p> : null}
-      {usedModel ? <p className="stamp text-pine">Written for this lab · {usedModel}</p> : null}
+      {usedModel ? <p className="stamp text-pine">{t("letters.writtenForLab")} · {usedModel}</p> : null}
       {draft ? (
         <textarea
           className="min-h-80 w-full rounded-xl border border-black/10 bg-paper p-4 font-sans text-sm leading-relaxed"
@@ -151,24 +153,24 @@ export function LettersPanel() {
         />
       ) : null}
 
-      <section className="rounded-xl bg-paper p-5 shadow-sm">
-        <h3 className="font-serif text-xl">Log an email you sent</h3>
+      <section className="card p-5">
+        <h3 className="font-serif text-xl">{t("letters.logSent")}</h3>
         <div className="mt-3 grid gap-2 md:grid-cols-2">
-          <Field label="To" value={to} onChange={setTo} />
-          <Field label="Subject" value={subject} onChange={setSubject} />
+          <Field label={t("letters.to")} value={to} onChange={setTo} />
+          <Field label={t("letters.subject")} value={subject} onChange={setSubject} />
         </div>
-        <button className="mt-3 rounded-full bg-persimmon px-4 py-2 text-sm text-white" onClick={logSent}>
-          Save to tracker
+        <button className="btn-red mt-3 rounded-full px-4 py-2 text-sm" onClick={logSent}>
+          {t("letters.saveTracker")}
         </button>
         <ul className="mt-4 space-y-2 text-sm">
           {mail.map((row) => (
             <li key={row.id} className="flex flex-wrap items-center justify-between gap-2 border-t border-black/5 pt-2">
               <span>
-                [{row.replied ? "replied" : "sent"}] {row.to} — {row.subject}
+                [{row.replied ? t("letters.replied") : t("letters.sent")}] {row.to} — {row.subject}
               </span>
               {!row.replied ? (
-                <button className="text-pine underline" onClick={() => markReplied(row.id)}>
-                  They replied
+                <button className="ink-link underline" onClick={() => markReplied(row.id)}>
+                  {t("letters.theyReplied")}
                 </button>
               ) : null}
             </li>

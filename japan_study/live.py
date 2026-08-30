@@ -87,11 +87,26 @@ def _handle_result(result: dict, findings: list[dict]) -> None:
     if not result.get("ok"):
         print(f"{clock()}  skip     {result.get('title')}: {result.get('error')}")
         return
-    if result.get("first_seen"):
-        print(f"{clock()}  snapshot {result['title']}")
-        return
-    if not result.get("changed"):
-        print(f"{clock()}  same     {result['title']}")
+
+    analysis = result.get("analysis") or {}
+    emails = analysis.get("emails") or []
+    dates = analysis.get("dates") or []
+    signals = analysis.get("signals") or []
+    new_emails = analysis.get("new_emails") or []
+    already = any(item.get("url") == result["url"] for item in findings)
+    fresh = result.get("first_seen") or result.get("changed") or not already
+
+    print(f"{clock()}  found    {result['title']}")
+    if emails:
+        print(f"           emails  {', '.join(emails[:6])}")
+    if dates:
+        print(f"           dates   {', '.join(dates[:6])}")
+    if signals:
+        print(f"           flags   {', '.join(signals[:5])}")
+    if not emails and not dates and not signals:
+        print("           nothing public on this page (form-only or blocked)")
+
+    if not fresh:
         return
 
     row = {
@@ -99,19 +114,17 @@ def _handle_result(result: dict, findings: list[dict]) -> None:
         "title": result["title"],
         "url": result["url"],
         "summary": result["summary"],
-        "emails": result["analysis"].get("new_emails") or [],
-        "dates": result["analysis"].get("new_dates") or [],
-        "signals": result["analysis"].get("signals") or [],
-        "snippets": result["analysis"].get("snippets") or [],
+        "emails": emails,
+        "dates": dates[:12],
+        "signals": signals,
+        "snippets": analysis.get("snippets") or [],
     }
+    findings[:] = [item for item in findings if item.get("url") != result["url"]]
     findings.append(row)
     write_json(FINDINGS_PATH, findings[-200:])
-    print(f"{clock()}  FIND     {result['summary']}")
-    if row["emails"]:
-        print(f"           emails  {', '.join(row['emails'][:5])}")
-    if row["dates"]:
-        print(f"           dates   {', '.join(row['dates'][:5])}")
-    macos_notification("Japan hunt — something new", result["summary"][:160])
+    print(f"           saved  {len(emails)} emails · {len(dates)} dates")
+    if result.get("changed") or new_emails:
+        macos_notification("Japan hunt", result["summary"][:160])
 
 
 def _refresh_board(

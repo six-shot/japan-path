@@ -46,30 +46,41 @@ export function rankScholarships(items: Scholarship[], today = new Date()): Rank
     });
 }
 
-export function nextActions(items: Scholarship[], followups: string[] = []): string[] {
+export function nextActions(
+  items: Scholarship[],
+  followups: string[] = [],
+  copy?: { honjo: string; tcens: string; apply: string; window: string; emailProfs: string },
+): string[] {
   const today = new Date();
   const ranked = rankScholarships(items, today);
   const actions: string[] = [];
   const honjo = daysUntil("2026-09-01", today);
+  const text = copy || {
+    honjo: "Honjo opens 1 Sep 2026 — apply at entry.hisf.or.jp by 31 Oct.",
+    tcens: "UTokyo T-cens (1–2 Sep) only if you already passed the 2026 embassy exam.",
+    apply: "Apply",
+    window: "Window opening",
+    emailProfs: "Email robotics professors now for MEXT university recommendation. Embassy 2027 is closed.",
+  };
   if (honjo !== null && honjo >= -1 && honjo <= 7) {
-    actions.push("Honjo opens 1 Sep 2026 — apply at entry.hisf.or.jp by 31 Oct.");
+    actions.push(text.honjo);
   }
   for (const row of ranked) {
     if (row.id === "utokyo-tcens-mext-2027") {
       if (row.urgency === "today" || row.urgency === "soon") {
-        actions.push("UTokyo T-cens (1–2 Sep) only if you already passed the 2026 embassy exam.");
+        actions.push(text.tcens);
       }
       continue;
     }
     if ((row.urgency === "today" || row.urgency === "soon") && row.dueIn !== null && row.dueIn <= 14 && row.deadline) {
-      actions.push(`Apply: ${row.name} by ${row.deadline}.`);
+      actions.push(`${text.apply}: ${row.name} by ${row.deadline}.`);
     } else if (row.openIn !== null && row.openIn >= 0 && row.openIn <= 7) {
-      actions.push(`Window opening: ${row.name} on ${row.opens}.`);
+      actions.push(`${text.window}: ${row.name} on ${row.opens}.`);
     }
   }
   const month = today.getMonth() + 1;
   if ([8, 9, 10, 11].includes(month)) {
-    actions.push("Email robotics professors now for MEXT university recommendation. Embassy 2027 is closed.");
+    actions.push(text.emailProfs);
   }
   actions.push(...followups.slice(0, 3));
   return [...new Set(actions)].slice(0, 8);

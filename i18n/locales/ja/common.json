@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "tag": "ロボット · 奨学金 · 日本",
+    "board": "ボード",
+    "money": "奨学金",
+    "schools": "大学",
+    "emails": "メール",
+    "hunt": "ハント",
+    "letters": "手紙",
+    "language": "言語"
+  },
+  "hero": {
+    "stamp": "給付型の進学",
+    "title": "大使館推薦MEXT 2027は終了。今は教授へ連絡し、本庄を開けましょう。",
+    "body": "奨学金、ロボット研究室、公式窓口、送った手紙の記録を、ひとつの場所に。",
+    "huntPages": "公式ページを探す",
+    "writeProfessor": "教授に書く"
+  },
+  "board": {
+    "doNext": "次にやること",
+    "windows": "募集期間",
+    "allAwards": "すべて見る",
+    "deadline": "締切",
+    "days": "日",
+    "officialPage": "公式ページ",
+    "lettersWaiting": "待ちの手紙",
+    "noFollowups": "催促はまだありません。",
+    "huntLog": "ハント記録",
+    "findings": "{{count}}件の発見",
+    "followUpLine": "フォロー: {{name}} <{{to}}> — {{subject}}"
+  },
+  "scholarships": {
+    "title": "給付の道",
+    "intro": "日付は必ず公式ページで確認してください。期間は動きます。大使館2027は終了。大学推薦と本庄がいまの本線です。",
+    "opens": "開始",
+    "due": "締切"
+  },
+  "schools": {
+    "title": "ロボット系大学院",
+    "intro": "先に教授へ、そのあと事務へ。教員ページを開き、ハントかメールで公開アドレスを取ってください。",
+    "admissions": "入学",
+    "international": "国際",
+    "faculty": "教員",
+    "contactForm": "問い合わせ",
+    "lab": "研究室"
+  },
+  "emails": {
+    "title": "公式メール",
+    "intro": "公開されている事務の宛先です。教授の名簿をかき集めたものではありません。下に研究室の公式ページを貼ると、そのページ上のメールだけ読みます。",
+    "sourcePage": "出典ページ",
+    "pullTitle": "公式ページからメールを取る",
+    "readPage": "ページを読む",
+    "reading": "読み込み中…",
+    "savedFromPages": "ページから保存"
+  },
+  "hunt": {
+    "title": "ハント",
+    "intro": "奨学金と大学の公式ページを確認します。新しいメール、日付、募集はここに残ります。通知を許可すると知らせます。",
+    "huntAll": "公式ページをすべて探す",
+    "huntingOf": "{{name}}を確認中…",
+    "openPage": "ページを開く",
+    "readingItem": "確認中 {{name}}",
+    "miss": "失敗: {{name}} — {{error}}",
+    "ok": "完了: {{summary}}",
+    "roundFinished": "一巡終了。"
+  },
+  "letters": {
+    "title": "手紙",
+    "intro": "まずはひな型を使ってください。後からAPIキーを足すと、教授ごとに文章を書き直せます。直して自分のメールから送り、ここに記録します。",
+    "yourName": "あなたの名前",
+    "yourEmail": "あなたのメール",
+    "professorName": "教授の姓",
+    "labName": "研究室",
+    "university": "大学",
+    "paperRead": "読んだ論文",
+    "labPage": "研究室の公式URL",
+    "anythingElse": "ほかに伝えたいこと",
+    "extraPlaceholder": "大学推薦MEXT、研究生から、学部の研究…",
+    "professorTemplate": "教授のひな型",
+    "admissionsTemplate": "入学のひな型",
+    "aiProfessor": "AIで教授へ",
+    "aiAdmissions": "AIで入学へ",
+    "writing": "作成中…",
+    "logSent": "送ったメールを記録",
+    "to": "宛先",
+    "subject": "件名",
+    "saveTracker": "記録する",
+    "replied": "返信あり",
+    "sent": "送信済",
+    "theyReplied": "返信が来た",
+    "writtenForLab": "この研究室向けに作成",
+    "couldNotWrite": "この手紙を書けませんでした。"
+  },
+  "urgency": {
+    "today": "今日",
+    "soon": "まもなく",
+    "upcoming": "近い",
+    "later": "後で",
+    "watch": "注視",
+    "passed": "終了"
+  },
+  "actions": {
+    "honjo": "本庄は2026年9月1日開始。10月31日までに entry.hisf.or.jp へ。",
+    "tcens": "東大T-cens（9月1–2日）は、2026年大使館一次を通過した人だけ。",
+    "apply": "応募",
+    "window": "受付開始",
+    "emailProfs": "今すぐロボットの教授へ。大学推薦MEXTが本線です。大使館2027は終了。"
+  }
+}

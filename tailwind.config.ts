@@ -5,18 +5,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#1a2438",
-        washi: "#f3eee4",
-        paper: "#fffdf8",
-        persimmon: "#c45c26",
-        pine: "#2c5f4e",
-        stamp: "#9b2d2d",
+        ink: "#111111",
+        washi: "#ffffff",
+        paper: "#ffffff",
+        persimmon: "#BC002D",
+        pine: "#BC002D",
+        stamp: "#BC002D",
+        flag: "#BC002D",
       },
       fontFamily: {
-        vt: ["var(--font-vt323)", "ui-monospace", "monospace"],
-        display: ["var(--font-vt323)", "ui-monospace", "monospace"],
-        serif: ["var(--font-vt323)", "ui-monospace", "monospace"],
-        sans: ["var(--font-vt323)", "ui-monospace", "monospace"],
+        display: ["var(--font-bebas)", "Impact", "sans-serif"],
+        serif: ["var(--font-bebas)", "Impact", "sans-serif"],
+        sans: ["Avenir Next", "Hiragino Sans", "Helvetica Neue", "sans-serif"],
       },
     },
   },

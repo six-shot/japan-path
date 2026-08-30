@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "tag": "Robotics · scholarships · Japan",
+    "board": "Board",
+    "money": "Money",
+    "schools": "Schools",
+    "emails": "Emails",
+    "hunt": "Hunt",
+    "letters": "Letters",
+    "language": "Language"
+  },
+  "hero": {
+    "stamp": "Your funded path",
+    "title": "Embassy MEXT 2027 is closed. Write professors and open Honjo now.",
+    "body": "Scholarships, robotics labs, official inboxes, and a log of every letter you send — in one place.",
+    "huntPages": "Hunt official pages",
+    "writeProfessor": "Write a professor"
+  },
+  "board": {
+    "doNext": "Do next",
+    "windows": "Registration windows",
+    "allAwards": "All awards",
+    "deadline": "Deadline",
+    "days": "days",
+    "officialPage": "Official page",
+    "lettersWaiting": "Letters waiting",
+    "noFollowups": "No overdue follow-ups.",
+    "huntLog": "Hunt log",
+    "findings": "{{count}} saved findings",
+    "followUpLine": "Follow up: {{name}} <{{to}}> — {{subject}}"
+  },
+  "scholarships": {
+    "title": "Funded routes",
+    "intro": "Confirm every date on the official page. Windows move. Embassy 2027 is closed; university recommendation and Honjo are live.",
+    "opens": "Opens",
+    "due": "Due"
+  },
+  "schools": {
+    "title": "Robotics graduate schools",
+    "intro": "Write the professor first, then the office. Open the faculty page, then use Hunt or Emails to pull a public address.",
+    "admissions": "Admissions",
+    "international": "International",
+    "faculty": "Faculty",
+    "contactForm": "Contact form",
+    "lab": "Lab"
+  },
+  "emails": {
+    "title": "Official emails",
+    "intro": "These are published office addresses, not harvested professor lists. Paste one lab page below to read emails on that page only.",
+    "sourcePage": "Source page",
+    "pullTitle": "Pull emails from one official page",
+    "readPage": "Read page",
+    "reading": "Reading…",
+    "savedFromPages": "Saved from pages"
+  },
+  "hunt": {
+    "title": "Hunt",
+    "intro": "Scan official scholarship and university pages. New emails, dates, and openings are saved here. Turn on notifications if you want a ping.",
+    "huntAll": "Hunt all official pages",
+    "huntingOf": "Hunting {{name}}…",
+    "openPage": "Open page",
+    "readingItem": "Reading {{name}}",
+    "miss": "Miss: {{name}} — {{error}}",
+    "ok": "OK: {{summary}}",
+    "roundFinished": "Round finished."
+  },
+  "letters": {
+    "title": "Letters",
+    "intro": "Use a template now. If you later add an API key, AI can rewrite each letter for that professor. Edit, send from your own mail, then log it.",
+    "yourName": "Your name",
+    "yourEmail": "Your email",
+    "professorName": "Professor family name",
+    "labName": "Lab",
+    "university": "University",
+    "paperRead": "Paper you read",
+    "labPage": "Lab page (official URL)",
+    "anythingElse": "Anything else to mention",
+    "extraPlaceholder": "MEXT university recommendation, research student first, your undergrad project…",
+    "professorTemplate": "Professor template",
+    "admissionsTemplate": "Admissions template",
+    "aiProfessor": "AI professor letter",
+    "aiAdmissions": "AI admissions letter",
+    "writing": "Writing…",
+    "logSent": "Log an email you sent",
+    "to": "To",
+    "subject": "Subject",
+    "saveTracker": "Save to tracker",
+    "replied": "replied",
+    "sent": "sent",
+    "theyReplied": "They replied",
+    "writtenForLab": "Written for this lab",
+    "couldNotWrite": "Could not write this letter."
+  },
+  "urgency": {
+    "today": "today",
+    "soon": "soon",
+    "upcoming": "upcoming",
+    "later": "later",
+    "watch": "watch",
+    "passed": "passed"
+  },
+  "actions": {
+    "honjo": "Honjo opens 1 Sep 2026 — apply at entry.hisf.or.jp by 31 Oct.",
+    "tcens": "UTokyo T-cens (1–2 Sep) only if you already passed the 2026 embassy exam.",
+    "apply": "Apply",
+    "window": "Window opening",
+    "emailProfs": "Email robotics professors now for MEXT university recommendation. Embassy 2027 is closed."
+  }
+}
